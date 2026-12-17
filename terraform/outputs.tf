@@ -66,3 +66,4 @@ output "ssh_private_command" {
   description = "SSH vao Private EC2 qua Public EC2 (ProxyJump, private key khong bi copy len bastion)"
   value       = "ssh -i ~/.ssh/nt548-lab2 -J ec2-user@${module.public_ec2.public_ip} ec2-user@${module.private_ec2.private_ip}"
 }
+# trigger ci
