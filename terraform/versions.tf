@@ -21,6 +21,7 @@ provider "aws" {
       Project   = var.project_name
       ManagedBy = "Terraform"
       Course    = "NT548"
+      Owner     = "linh"
     }
   }
 }
