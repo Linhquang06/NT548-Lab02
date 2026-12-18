@@ -202,7 +202,7 @@ EOC
                     sh '''
                         kubectl -n ${K8S_NAMESPACE} exec deploy/frontend -- wget -qO- http://user-service:3001/health
                         kubectl -n ${K8S_NAMESPACE} exec deploy/frontend -- wget -qO- http://product-service:5000/health
-                        kubectl -n ${K8S_NAMESPACE} exec deploy/frontend -- wget -qO- http://localhost:8080/api/products
+                        kubectl -n ${K8S_NAMESPACE} exec deploy/frontend -- wget -qO- http://127.0.0.1:8080/api/products
                     '''
                 }
             }
